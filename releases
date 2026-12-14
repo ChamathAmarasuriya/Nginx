@@ -1,0 +1,8 @@
+location /releases {
+       alias /usr/share/nginx/html/releases;
+       autoindex on;
+       sendfile on;
+       aio on;
+       error_log /var/log/nginx/releases.log debug;
+}
+
